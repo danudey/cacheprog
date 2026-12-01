@@ -13,7 +13,7 @@ require (
 	github.com/aws/smithy-go v1.28.5
 	github.com/charmbracelet/log v1.0.0
 	github.com/felixge/fgprof v0.9.5
-	github.com/klauspost/compress v1.20.3
+	github.com/klauspost/compress v1.20.5
 	github.com/stretchr/testify v1.12.1
 	github.com/valyala/bytebufferpool v1.0.0
 	github.com/valyala/fasttemplate v1.2.2
